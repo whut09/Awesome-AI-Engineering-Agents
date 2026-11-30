@@ -119,6 +119,7 @@ are relevant to engineering agents.
 
 | Project | Engineering use | License | Added |
 |:---|:---|:---:| :---: |
+| [os-optics-kit](https://github.com/JunLin615/os-optics-kit) | Vendor-neutral agent skills, parallel sweep/tolerance workflows, `.zmx`/`.seq`/`.len` prescription import, and 18 reproducible optical design cases for OS Optics | MIT | 2026-11-29 |
 | [DeepLens](https://github.com/vccimaging/DeepLens) | Differentiable geometric optics and automatic lens design | Apache-2.0 | 2026-08-12 |
 | [DeepTrack 2.0](https://github.com/softmatterlab/DeepTrack2) | Microscopy, particle tracking, and optical characterization | MIT | 2026-08-11 |
 | [diffractsim](https://github.com/rafael-fuente/diffractsim) | Differentiable diffraction simulation | MPL-2.0 | 2026-08-11 |
@@ -135,6 +136,8 @@ and analysis capabilities that an optical agent can call and validate against.
 
 | Project | Agent role | Interface | License | Added |
 |:---|:---|:---:|:---:| :---: |
+| [os-optics](https://github.com/JunLin615/os-optics) | Stateless, high-parallelism optical design and 3D ray-tracing engine for agent workflows, with 3,000+ real-world optical components, 1,200+ optical materials, MTF/PSF/tolerance analysis, and explicit validity bounds | Python / CLI | MIT | 2026-11-29 |
+| [os-optics-lens](https://github.com/JunLin615/os-optics-lens) | Searchable library of 2,516 verified native optical prescriptions (2,535 configurations) with provenance for retrieval-seeded agent design starts | Python / CLI | MIT | 2026-11-29 |
 | [HCIPy](https://github.com/ehpor/hcipy) | Optical propagation and high-contrast imaging simulation | Python | MIT | 2026-08-12 |
 | [POPPY](https://github.com/spacetelescope/poppy) | Physical-optics propagation and point-spread-function analysis | Python | BSD-3-Clause | 2026-08-12 |
 | [prysm](https://github.com/brandondube/prysm) | Physical optics, phase retrieval, aberration analysis, and ray tracing | Python | MIT | 2026-08-12 |

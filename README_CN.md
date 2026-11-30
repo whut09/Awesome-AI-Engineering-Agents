@@ -107,6 +107,7 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 项目 | 工程用途 | 许可证 | 收录日期 |
 |:---|:---|:---:| :---: |
+| [os-optics-kit](https://github.com/JunLin615/os-optics-kit) | 面向 OS Optics 的跨平台智能体技能、并行扫参与公差工具、`.zmx`/`.seq`/`.len` 处方导入及 18 个可复现光学设计案例 | MIT | 2026-11-29 |
 | [DeepLens](https://github.com/vccimaging/DeepLens) | 可微分几何光学与自动镜头设计 | Apache-2.0 | 2026-08-12 |
 | [DeepTrack 2.0](https://github.com/softmatterlab/DeepTrack2) | 显微成像、粒子跟踪与光学表征 | MIT | 2026-08-11 |
 | [diffractsim](https://github.com/rafael-fuente/diffractsim) | 可微分衍射仿真 | MPL-2.0 | 2026-08-11 |
@@ -122,6 +123,8 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 项目 | 智能体中的作用 | 接口 | 许可证 | 收录日期 |
 |:---|:---|:---:|:---:| :---: |
+| [os-optics](https://github.com/JunLin615/os-optics) | 面向智能体与高并行工作流的无状态光学设计与三维光线追迹引擎，内置 3,000+ 真实光学元件与 1,200+ 光学材料，支持 MTF/PSF、公差分析与显式物理有效域校验 | Python / CLI | MIT | 2026-11-29 |
+| [os-optics-lens](https://github.com/JunLin615/os-optics-lens) | 包含 2,516 条经核验且可溯源的原生光学处方（2,535 个构型）的可检索库，用于智能体检索式设计起始点 | Python / CLI | MIT | 2026-11-29 |
 | [HCIPy](https://github.com/ehpor/hcipy) | 光学传播与高对比度成像仿真 | Python | MIT | 2026-08-12 |
 | [POPPY](https://github.com/spacetelescope/poppy) | 物理光学传播与点扩散函数分析 | Python | BSD-3-Clause | 2026-08-12 |
 | [prysm](https://github.com/brandondube/prysm) | 物理光学、相位恢复、像差分析与光线追迹 | Python | MIT | 2026-08-12 |
