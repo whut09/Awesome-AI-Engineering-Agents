@@ -3,7 +3,7 @@
 [English](README.md) | [简体中文](README_CN.md)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Updated](https://img.shields.io/badge/updated-2026--11-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12-blue)
 ![License](https://img.shields.io/github/license/whut09/Awesome-AI-Engineering-Agents)
 
 **English**
@@ -108,6 +108,7 @@ are relevant to engineering agents.
 
 | Year | Venue / source | Paper | Workflow | Added |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv preprint | [QuOptLab: Advancing Quantum Optics Experiments with an AI Agent](https://arxiv.org/abs/2611.32000) | Simulated quantum-optics lab agent for thin-film metrology and edge-coupler design | 2026-12-04 |
 | 2026 | arXiv preprint | [An Agent-Driven, Cross-Validated Inverse-Design Pipeline for Dielectric Metasurfaces](https://arxiv.org/abs/2611.08127) | Coding-agent metasurface inverse design with FDTD cross-validation | 2026-11-17 |
 | 2026 | arXiv preprint | [A Self-Evolving Agentic Framework for Metasurface Inverse Design](https://arxiv.org/abs/2604.01480) | Skill-evolving coding agent for metasurface inverse design | 2026-11-04 |
 | 2026 | arXiv preprint | [LensDesigner: A Self-Improving Agent for Optical Lens Design](https://arxiv.org/abs/2609.30450) | Self-improving lens design agent with retrieval-seeded starts | 2026-10-09 |
@@ -177,6 +178,9 @@ generation and implementation are in [FPGA Engineering](#fpga-engineering).
 
 | Year | Venue / source | Paper | Workflow | Added |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv preprint | [svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA](https://arxiv.org/abs/2612.03431) | Zero-dependency compiler SDK with incremental queries and MCP/LSP/DAP services for agentic VLSI verification | 2026-12-04 |
+| 2026 | arXiv preprint | [OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis](https://arxiv.org/abs/2611.38637) | Synthesizes 18K executable training environments from merged hardware PRs and post-trains agents with SFT and online GRPO | 2026-12-04 |
+| 2026 | arXiv preprint | [TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration](https://arxiv.org/abs/2611.32255) | Copy-on-write live container forks that accelerate stateful agentic EDA exploration and DRC flows | 2026-12-04 |
 | 2026 | arXiv preprint | [SiliconGym: A Versatile Reinforcement Learning Environment for Agentic EDA](https://arxiv.org/abs/2611.25658) | Cross-task RL environment for hardware design and verification | 2026-11-21 |
 | 2026 | arXiv preprint | [PVTSizing 2.0: A Fast and Reliable Analog Circuit Sizing Operator for Agentic EDA Workflows](https://arxiv.org/abs/2611.22328) | Agentic analog sizing with PVT-corner optimizer | 2026-11-21 |
 | 2026 | arXiv preprint | [Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents](https://arxiv.org/abs/2611.19056) | Execution-grounded EDA scripting across SKILL and Tcl | 2026-11-17 |
@@ -197,6 +201,7 @@ generation and implementation are in [FPGA Engineering](#fpga-engineering).
 
 | Year | Venue / source | Paper | Workflow | Added |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv preprint | [AgentDRC: Multi-Agent Algorithms for Spatially-Aware Automated DRC Correction](https://arxiv.org/abs/2611.31876) | Spatially-aware multi-agent DRC correction with geometric and semantic constraint verification | 2026-12-04 |
 | 2026 | arXiv preprint | [From Natural Language to Real Schematics: An Automated Workflow for Power Electronics Schematic Synthesis](https://arxiv.org/abs/2610.38201) | Verified power-electronics KiCad schematic synthesis | 2026-11-04 |
 | 2026 | arXiv preprint | [RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks](https://arxiv.org/abs/2610.20935) | Contract-governed PCB placement, routing, and repair | 2026-11-04 |
 | 2026 | arXiv preprint | [pcbGPT: Automatic PCB Schematic Synthesis from Natural Language Requirements](https://arxiv.org/abs/2606.01188) | Natural-language PCB schematic synthesis in KiCad | 2026-10-09 |
@@ -222,6 +227,7 @@ generation and implementation are in [FPGA Engineering](#fpga-engineering).
 
 | Project | Engineering use | License | Added |
 |:---|:---|:---:| :---: |
+| [Micius-Flash](https://github.com/Zhiman-BJ/Micius-Flash) | 27B engineering VLM with inference code and SemiBench, Semiconductor Agent, and PCB Agent evaluation suites | Apache-2.0 (code; weights restricted) | 2026-12-04 |
 | [pcb-layout-llm](https://github.com/Ssbullock/pcb-layout-llm) | Fine-tuned Qwen2.5-Coder-32B LoRA (SFT + GRPO) for KiCad PCB architectural planning, routing-strategy generation, and a 23-board blind benchmark | None (unlicensed) | 2026-11-24 |
 | [Copper](https://github.com/claynicholson/copper-kicad-mcp) | MCP server with 31 tools for KiCad schematic, parts, routing, ERC/DRC, and fab-file export | MIT | 2026-11-21 |
 | [Copperhead](https://github.com/copperheadhq/copperhead) | Spec- and verification-gated AI agent for KiCad PCB design, documentation, and ERC/DRC checks | Apache-2.0 | 2026-11-21 |
@@ -285,6 +291,8 @@ simulation, and drawing/BIM review.
 
 | Year | Venue / source | Paper | Workflow | Added |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv preprint | [Mining and Simulating Engineer Workflows for Agentic CAD Modeling](https://arxiv.org/abs/2611.38444) | Engineer-workflow action space and benchmark for text-to-part, three-view reconstruction, and kinematic assembly generation | 2026-12-04 |
+| 2026 | arXiv preprint | [Controllable CAD Generation and Interactive Editing of Fluid Rotors](https://arxiv.org/abs/2611.33617) | VaneCraft agent framework for controllable rotor CAD generation, inversion, and interactive parametric editing | 2026-12-04 |
 | 2026 | arXiv preprint | [AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations](https://arxiv.org/abs/2611.26003) | Simulation-driven redesign of 1650-parameter CAD parts | 2026-11-21 |
 | 2026 | arXiv preprint | [Can It Actually Work? Synthesizing Functional CAD Mechanisms](https://arxiv.org/abs/2610.26861) | Simulation-verified functional CAD mechanism synthesis | 2026-11-04 |
 | 2026 | arXiv preprint | [Vision2CAD: A Visual Agent Harness for Explicit Geometry Referencing and Localization in Parametric CAD Modeling](https://arxiv.org/abs/2609.22688) | Visual agent harness for parametric CAD modeling | 2026-10-09 |
@@ -347,6 +355,8 @@ simulation, and drawing/BIM review.
 
 | Year | Venue / source | Paper | Workflow | Added |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv preprint | [CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation](https://arxiv.org/abs/2611.37262) | Executable-recipe data engine producing B-Rep parts, drawings, annotations, and assemblies with deterministic evaluation | 2026-12-04 |
+| 2026 | arXiv preprint | [CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563) | Locally-run VLM agent that reconstructs editable CadQuery or FreeCAD programs from meshes using geometric instruments | 2026-12-04 |
 | 2026 | arXiv preprint | [CADFather: Autonomous CAD Reconstruction through Coordinated Tool Use](https://arxiv.org/abs/2610.09127) | Tool-coordinated parametric CAD reconstruction from meshes | 2026-11-21 |
 | 2026 | arXiv preprint | [Rethinking Human Intent-to-CAD: Parametric CAD Model Generation via Cooperative Multi-Task Alignment and Spatial-Aware Reinforcement Learning](https://arxiv.org/abs/2610.15681) | Sketch-and-text to parametric CAD code | 2026-11-04 |
 | 2026 | arXiv preprint | [VisCAD: A Foundation Model Suite with Multimodal Industrial CAD Intelligence](https://arxiv.org/abs/2609.03811) | Industrial part-level and assembly-level CAD generation | 2026-10-09 |
@@ -439,6 +449,8 @@ as execution and validation backends for structural-engineering agents.
 
 | Year | Venue / source | Benchmark | What it tests | Added |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv preprint | [PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation](https://arxiv.org/abs/2611.40526) | Native CAD benchmark with machine-checkable requirements and agentic evaluation across text-to-CAD, drawing-to-CAD, and family modification | 2026-12-04 |
+| 2026 | arXiv preprint | [CivilCADBench: Benchmarking Multimodal LLMs for Understanding, Reconstructing, and Designing Civil Engineering Drawing Sets](https://arxiv.org/abs/2611.28853) | Real infrastructure drawing sets for multimodal understanding, editable CAD reconstruction, and civil design | 2026-12-04 |
 | 2026 | arXiv preprint | [Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063) | CAD action silent-failure and claim-calibration benchmark | 2026-11-17 |
 | 2026 | arXiv preprint | [Assessing the CAD Capabilities of General-Purpose AI Models: A Case Study of GPT-6 Astra](https://arxiv.org/abs/2610.24451) | General-purpose AI across CAD understanding, generation, editing, and evaluation | 2026-11-04 |
 | 2026 | arXiv preprint | [LMBuild: Evaluating LLM Agents for Generating Buildable and Functional Structures](https://arxiv.org/abs/2610.04292) | Buildable and functional assembled structures | 2026-11-04 |
@@ -457,6 +469,8 @@ manufacturability, and behavior under downstream analysis.
 
 | Project | Engineering use | License | Added |
 |:---|:---|:---:| :---: |
+| [CADMAGEDDON](https://github.com/kulibinai/cadmageddon) | Local VLM agent reconstructing editable CadQuery or FreeCAD CAD programs from meshes with geometric fitting instruments | MIT | 2026-12-04 |
+| [new-acad](https://github.com/Jjo37/new-acad) | In-app AI assistant for AutoCAD and Civil 3D with 274 MCP tools and 420 plugin methods for surfaces, alignments, corridors, and pipe networks | MIT | 2026-12-04 |
 | [SolidWorks GPT Plugin](https://github.com/Erfouni/solidworks-GPT-plugin) | Codex agent skills for SolidWorks that confirm units, tolerances and design rules before modeling and gate delivery on rebuild, mass and bounding-box validation | MIT | 2026-10-04 |
 | [AgentSCAD](https://github.com/Kevoyuan/AgentSCAD) | Generates and repairs OpenSCAD models with geometry and manufacturability validation | MIT | 2026-08-12 |
 | [CADAM](https://github.com/Adam-CAD/CADAM) | Converts text or images into editable parametric OpenSCAD, STL, and DXF artifacts | GPL-3.0 | 2026-08-12 |
@@ -621,6 +635,10 @@ place-and-route, timing prediction, and bitstream-oriented agent workflows.
 
 | Year | Venue | Paper | Workflow | Added |
 |:---:|:---:|:---|:---| :---: |
+| 2026 | arXiv preprint | [VeriScope: Measuring Verification-Ready Verilog Artifacts](https://arxiv.org/abs/2612.01356) | 568-task Verilog evaluation suite with simulation and artifact-level review | 2026-12-04 |
+| 2026 | arXiv preprint | [QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification](https://arxiv.org/abs/2611.36857) | Lean 4 agentic theorem proving with speculated IRs and Yosys-to-Lean compilation for RTL equivalence | 2026-12-04 |
+| 2026 | arXiv preprint | [SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair](https://arxiv.org/abs/2611.35437) | 413 verified RTL security-vulnerability instances from real open-source IP for detection, localization, and repair | 2026-12-04 |
+| 2026 | arXiv preprint | [From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions](https://arxiv.org/abs/2611.35233) | Agentic helper-assertion construction that advances bounded RTL properties to unbounded proofs | 2026-12-04 |
 | 2026 | ICLAD | [Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity](https://arxiv.org/abs/2611.23905) | Inference-time scaling for UVM testbench synthesis | 2026-11-21 |
 | 2026 | ASP-DAC | [Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development](https://arxiv.org/abs/2611.13705) | Formal verification for agentic hardware | 2026-11-17 |
 | 2026 | arXiv | [Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL](https://arxiv.org/abs/2611.12712) | SVA snapshot regression for AI-written RTL | 2026-11-17 |
@@ -647,6 +665,14 @@ place-and-route, timing prediction, and bitstream-oriented agent workflows.
 
 | Year | Venue / source | Paper | Workflow | Added |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv preprint | [Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints](https://arxiv.org/abs/2612.03410) | Contract-guided waypoints and local BMC for hard-to-reach RTL cross-coverage targets | 2026-12-04 |
+| 2026 | arXiv preprint | [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](https://arxiv.org/abs/2612.01783) | Task-level verification that lets LLM agents optimize scheduling and memory-access architecture | 2026-12-04 |
+| 2026 | arXiv preprint | [RTLuminate: Illuminating RTL Code Generation with Assertion Feedback](https://arxiv.org/abs/2611.41490) | Assertion mining and feedback from open SLMs to iteratively improve functional correctness of generated RTL | 2026-12-04 |
+| 2026 | arXiv preprint | [SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection](https://arxiv.org/abs/2611.39330) | Locally deployable 14B SDC generator trained with SFT and GRPO plus reference injection | 2026-12-04 |
+| 2026 | arXiv preprint | [VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](https://arxiv.org/abs/2611.38811) | Local RL and cloud LLM closed-loop verification keeping proprietary RTL and waveforms on-premise | 2026-12-04 |
+| 2026 | arXiv preprint | [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory](https://arxiv.org/abs/2611.37679) | Auditable multi-agent RTL workflow with deterministic verifiers and verifier-gated shared memory | 2026-12-04 |
+| 2026 | arXiv preprint | [AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design](https://arxiv.org/abs/2611.33093) | LLM coding agents generating synthesizable LLM-decoder RTL with held-out tests and state-debug feedback | 2026-12-04 |
+| 2026 | arXiv preprint | [RTLDetective: Agentic RTL Debugging through Dataflow Analysis and Simulation-Guided Fault Localization](https://arxiv.org/abs/2611.31709) | Multi-agent RTL debugging with signal-dependency graphs, waveform failure data, and guided simulation | 2026-12-04 |
 | 2026 | arXiv preprint | [Meta-RTL: Evolving Agent Harnesses for RTL Optimization](https://arxiv.org/abs/2611.25891) | Evolved RTL optimization harnesses | 2026-11-21 |
 | 2026 | arXiv preprint | [Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents](https://arxiv.org/abs/2611.13713) | Tool-grounded RTL optimization and skill reuse | 2026-11-17 |
 | 2026 | arXiv preprint | [Causal Signal Credit Assignment for Verilog Code Generation via Counterfactual Hardware Verification](https://arxiv.org/abs/2611.11848) | Signal-level credit assignment for Verilog training | 2026-11-17 |

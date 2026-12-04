@@ -3,7 +3,7 @@
 [English](README.md) | [简体中文](README_CN.md)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![更新时间](https://img.shields.io/badge/updated-2026--11-blue)
+![更新时间](https://img.shields.io/badge/updated-2026--12-blue)
 ![许可证](https://img.shields.io/github/license/whut09/Awesome-AI-Engineering-Agents)
 
 **English**
@@ -96,6 +96,7 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 年份 | 期刊/来源 | 论文 | 工程流程 | 收录日期 |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [QuOptLab: Advancing Quantum Optics Experiments with an AI Agent](https://arxiv.org/abs/2611.32000) | 模拟量子光学实验室智能体，用于薄膜测厚与边缘耦合器设计 | 2026-12-04 |
 | 2026 | arXiv 预印本 | [An Agent-Driven, Cross-Validated Inverse-Design Pipeline for Dielectric Metasurfaces](https://arxiv.org/abs/2611.08127) | 编码智能体驱动的超表面逆向设计，FDTD 交叉验证 | 2026-11-17 |
 | 2026 | arXiv 预印本 | [A Self-Evolving Agentic Framework for Metasurface Inverse Design](https://arxiv.org/abs/2604.01480) | 技能进化的超表面逆向设计编码智能体 | 2026-11-04 |
 | 2026 | arXiv 预印本 | [LensDesigner: A Self-Improving Agent for Optical Lens Design](https://arxiv.org/abs/2609.30450) | 检索种子启动的自进化镜头设计智能体 | 2026-10-09 |
@@ -163,6 +164,9 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 年份 | 期刊/来源 | 论文 | 工程流程 | 收录日期 |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA](https://arxiv.org/abs/2612.03431) | 零依赖编译器 SDK，提供增量查询与 MCP/LSP/DAP 服务，支撑智能体 VLSI 前端验证 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis](https://arxiv.org/abs/2611.38637) | 从已合并硬件 PR 合成 1.8 万个可执行训练环境，用 SFT 与在线 GRPO 后训练硬件工程智能体 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration](https://arxiv.org/abs/2611.32255) | 写时复制的实时容器分叉，加速有状态智能体 EDA 探索与 DRC 流程 | 2026-12-04 |
 | 2026 | arXiv 预印本 | [SiliconGym: A Versatile Reinforcement Learning Environment for Agentic EDA](https://arxiv.org/abs/2611.25658) | 跨任务硬件设计与验证 RL 环境 | 2026-11-21 |
 | 2026 | arXiv 预印本 | [PVTSizing 2.0: A Fast and Reliable Analog Circuit Sizing Operator for Agentic EDA Workflows](https://arxiv.org/abs/2611.22328) | 带 PVT 工艺角优化器的模拟电路智能体尺寸设计 | 2026-11-21 |
 | 2026 | arXiv 预印本 | [Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents](https://arxiv.org/abs/2611.19056) | 执行接地 EDA 脚本智能体（SKILL/Tcl） | 2026-11-17 |
@@ -183,6 +187,7 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 年份 | 期刊/来源 | 论文 | 工程流程 | 收录日期 |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [AgentDRC: Multi-Agent Algorithms for Spatially-Aware Automated DRC Correction](https://arxiv.org/abs/2611.31876) | 空间感知的多智能体 DRC 违规修正，结合几何与语义约束验证 | 2026-12-04 |
 | 2026 | arXiv 预印本 | [From Natural Language to Real Schematics: An Automated Workflow for Power Electronics Schematic Synthesis](https://arxiv.org/abs/2610.38201) | 带验证闭环的功率电子 KiCad 原理图综合 | 2026-11-04 |
 | 2026 | arXiv 预印本 | [RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks](https://arxiv.org/abs/2610.20935) | 契约约束下的 PCB 布局、布线与修复 | 2026-11-04 |
 | 2026 | arXiv 预印本 | [pcbGPT: Automatic PCB Schematic Synthesis from Natural Language Requirements](https://arxiv.org/abs/2606.01188) | 自然语言到 KiCad 原理图综合 | 2026-10-09 |
@@ -208,6 +213,7 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 项目 | 工程用途 | 许可证 | 收录日期 |
 |:---|:---|:---:| :---: |
+| [Micius-Flash](https://github.com/Zhiman-BJ/Micius-Flash) | 27B 工程多模态大模型，开放推理代码与 SemiBench、半导体智能体、PCB 智能体三套评测集 | Apache-2.0（代码；权重受限） | 2026-12-04 |
 | [pcb-layout-llm](https://github.com/Ssbullock/pcb-layout-llm) | 微调 Qwen2.5-Coder-32B LoRA（SFT + GRPO），用于 KiCad PCB 架构规划、布线策略生成与 23 板盲测基准 | 无许可证 | 2026-11-24 |
 | [Copper](https://github.com/claynicholson/copper-kicad-mcp) | 31 个 KiCad MCP 工具：原理图、元件、布线、ERC/DRC 与制造文件导出 | MIT | 2026-11-21 |
 | [Copperhead](https://github.com/copperheadhq/copperhead) | 规格与验证双门禁的 KiCad PCB 设计、文档与 ERC/DRC 智能体 | Apache-2.0 | 2026-11-21 |
@@ -267,6 +273,8 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 年份 | 期刊/来源 | 论文 | 工程流程 | 收录日期 |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [Mining and Simulating Engineer Workflows for Agentic CAD Modeling](https://arxiv.org/abs/2611.38444) | 以工程师工作流为动作空间，配套文本到零件、三视图重建与运动学装配生成基准 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [Controllable CAD Generation and Interactive Editing of Fluid Rotors](https://arxiv.org/abs/2611.33617) | VaneCraft 智能体框架，实现流体转子 CAD 的可控生成、反演恢复与交互式参数编辑 | 2026-12-04 |
 | 2026 | arXiv 预印本 | [AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations](https://arxiv.org/abs/2611.26003) | 1650 个 CAD 参数的仿真驱动零件重设计 | 2026-11-21 |
 | 2026 | arXiv 预印本 | [Can It Actually Work? Synthesizing Functional CAD Mechanisms](https://arxiv.org/abs/2610.26861) | 仿真验证的功能性 CAD 机构综合 | 2026-11-04 |
 | 2026 | arXiv 预印本 | [Vision2CAD: A Visual Agent Harness for Explicit Geometry Referencing and Localization in Parametric CAD Modeling](https://arxiv.org/abs/2609.22688) | 参数化 CAD 建模的视觉智能体框架 | 2026-10-09 |
@@ -329,6 +337,8 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 年份 | 期刊/来源 | 论文 | 工程流程 | 收录日期 |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation](https://arxiv.org/abs/2611.37262) | 可执行配方数据引擎，生成 B-Rep 零件、图纸、标注与装配并进行确定性评估 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563) | 本地运行的视觉语言智能体，借助几何测量工具从网格重建可编辑的 CadQuery 或 FreeCAD 程序 | 2026-12-04 |
 | 2026 | arXiv 预印本 | [CADFather: Autonomous CAD Reconstruction through Coordinated Tool Use](https://arxiv.org/abs/2610.09127) | 多工具协同的网格到参数化 CAD 重建 | 2026-11-21 |
 | 2026 | arXiv 预印本 | [Rethinking Human Intent-to-CAD: Parametric CAD Model Generation via Cooperative Multi-Task Alignment and Spatial-Aware Reinforcement Learning](https://arxiv.org/abs/2610.15681) | 草图与文本到参数化 CAD 代码 | 2026-11-04 |
 | 2026 | arXiv 预印本 | [VisCAD: A Foundation Model Suite with Multimodal Industrial CAD Intelligence](https://arxiv.org/abs/2609.03811) | 工业级零件与装配体 CAD 生成 | 2026-10-09 |
@@ -420,6 +430,8 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 年份 | 期刊/来源 | 基准 | 测试内容 | 收录日期 |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation](https://arxiv.org/abs/2611.40526) | 原生 CAD 基准，以可机检设计需求与智能体评估覆盖文本到 CAD、图纸到 CAD 与同族修改 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [CivilCADBench: Benchmarking Multimodal LLMs for Understanding, Reconstructing, and Designing Civil Engineering Drawing Sets](https://arxiv.org/abs/2611.28853) | 基于真实基础设施图纸集，评测多模态理解、可编辑 CAD 重建与土木工程设计 | 2026-12-04 |
 | 2026 | arXiv 预印本 | [Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063) | CAD 操作静默失败与声明校准基准 | 2026-11-17 |
 | 2026 | arXiv 预印本 | [Assessing the CAD Capabilities of General-Purpose AI Models: A Case Study of GPT-6 Astra](https://arxiv.org/abs/2610.24451) | 通用 AI 在 CAD 理解、生成、编辑与评估上的实测 | 2026-11-04 |
 | 2026 | arXiv 预印本 | [LMBuild: Evaluating LLM Agents for Generating Buildable and Functional Structures](https://arxiv.org/abs/2610.04292) | 可建造且可功能的装配结构生成评测 | 2026-11-04 |
@@ -437,6 +449,8 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 项目 | 工程用途 | 许可证 | 收录日期 |
 |:---|:---|:---:| :---: |
+| [CADMAGEDDON](https://github.com/kulibinai/cadmageddon) | 本地视觉语言智能体，借助几何拟合工具从网格重建可编辑 CadQuery 或 FreeCAD 程序 | MIT | 2026-12-04 |
+| [new-acad](https://github.com/Jjo37/new-acad) | AutoCAD / Civil 3D 内置 AI 助手，提供 274 个 MCP 工具与 420 个插件方法，覆盖曲面、路线、廊道与管网 | MIT | 2026-12-04 |
 | [SolidWorks GPT Plugin](https://github.com/Erfouni/solidworks-GPT-plugin) | 用于 SolidWorks 设计的 Codex 智能体技能：建模前确认单位、公差和设计规则，交付前进行重建、质量和包围盒验证 | MIT | 2026-10-04 |
 | [AgentSCAD](https://github.com/Kevoyuan/AgentSCAD) | 生成和修复 OpenSCAD 模型，并执行几何与可制造性验证 | MIT | 2026-08-12 |
 | [CADAM](https://github.com/Adam-CAD/CADAM) | 将文本或图像转换为可编辑的参数化 OpenSCAD、STL 和 DXF 工件 | GPL-3.0 | 2026-08-12 |
@@ -592,6 +606,10 @@ AI 与传统基础工具的区分、基于成熟度的筛选方式，以及部�
 
 | 年份 | 会议/期刊 | 论文 | 工程流程 | 收录日期 |
 |:---:|:---:|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [VeriScope: Measuring Verification-Ready Verilog Artifacts](https://arxiv.org/abs/2612.01356) | 568 题 Verilog 评测集，用仿真执行与产物级审查衡量输出质量 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification](https://arxiv.org/abs/2611.36857) | Lean 4 智能体定理证明，结合推测 IR 与 Yosys-to-Lean 编译完成大规模 RTL 等价验证 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair](https://arxiv.org/abs/2611.35437) | 从真实开源 IP 构造 413 个经核实的 RTL 安全漏洞实例，评测检测、定位与修复 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions](https://arxiv.org/abs/2611.35233) | 智能体构造辅助断言，将大量有界 RTL 性质推进到无界证明 | 2026-12-04 |
 | 2026 | ICLAD | [Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity](https://arxiv.org/abs/2611.23905) | UVM 测试平台合成的推理时扩展 | 2026-11-21 |
 | 2026 | ASP-DAC | [Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development](https://arxiv.org/abs/2611.13705) | 面向智能体硬件的形式验证 | 2026-11-17 |
 | 2026 | arXiv | [Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL](https://arxiv.org/abs/2611.12712) | AI 生成 RTL 的 SVA 快照回归验证 | 2026-11-17 |
@@ -618,6 +636,14 @@ AI 与传统基础工具的区分、基于成熟度的筛选方式，以及部�
 
 | 年份 | 期刊/来源 | 论文 | 工程流程 | 收录日期 |
 |:---:|:---|:---|:---| :---: |
+| 2026 | arXiv 预印本 | [Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints](https://arxiv.org/abs/2612.03410) | 契约引导的路点与局部 BMC，攻克难命中的 RTL 交叉覆盖率目标 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](https://arxiv.org/abs/2612.01783) | 任务级验证放宽严格等价，让大模型智能体优化调度与存储访问架构 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [RTLuminate: Illuminating RTL Code Generation with Assertion Feedback](https://arxiv.org/abs/2611.41490) | 通过断言挖掘与开源小模型反馈迭代提升生成 RTL 的功能正确率 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection](https://arxiv.org/abs/2611.39330) | 可本地部署的 14B 时序约束生成模型，结合 SFT、GRPO 与参考脚本注入 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](https://arxiv.org/abs/2611.38811) | 本地强化学习与云端大模型闭环验证，专有 RTL 与波形不出内网 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory](https://arxiv.org/abs/2611.37679) | 可审计多智能体 RTL 流程，确定性验证器与共享记忆仅接受经验证的改进 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design](https://arxiv.org/abs/2611.33093) | 用 LLM 编码智能体生成可综合的解码器 RTL，强调状态调试反馈与留出集测试 | 2026-12-04 |
+| 2026 | arXiv 预印本 | [RTLDetective: Agentic RTL Debugging through Dataflow Analysis and Simulation-Guided Fault Localization](https://arxiv.org/abs/2611.31709) | 多智能体 RTL 调试，结合信号依赖图、波形失败信息与定向仿真定位功能错误 | 2026-12-04 |
 | 2026 | arXiv 预印本 | [Meta-RTL: Evolving Agent Harnesses for RTL Optimization](https://arxiv.org/abs/2611.25891) | 可进化的 RTL 优化智能体框架 | 2026-11-21 |
 | 2026 | arXiv 预印本 | [Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents](https://arxiv.org/abs/2611.13713) | 工具接地的 RTL 优化与技能复用 | 2026-11-17 |
 | 2026 | arXiv 预印本 | [Causal Signal Credit Assignment for Verilog Code Generation via Counterfactual Hardware Verification](https://arxiv.org/abs/2611.11848) | 反事实硬件验证的 Verilog 信号级信用分配 | 2026-11-17 |
