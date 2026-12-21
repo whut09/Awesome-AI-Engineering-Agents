@@ -485,6 +485,7 @@ manufacturability, and behavior under downstream analysis.
 | [CREOSON](https://github.com/SimplifiedLogic/creoson) | Remote JSON automation for Creo parts, assemblies, parameters, features, drawings, BOMs, and exports | JSON / HTTP | MIT | 2026-09-02 |
 | [creopyson](https://github.com/Zepmanbc/creopyson) | Python client for CREOSON-based Creo batch pipelines | Python | MIT | 2026-09-02 |
 | [creo-mcp](https://github.com/yangkunyi/creo-mcp) | MCP bridge for opening STEP files, executing Creo-side Python, and querying engineering knowledge | MCP / Python | MIT, alpha | 2026-09-02 |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | Freemium | - |
 | Pro/TOOLKIT | Deep Creo C/C++ API for feature creation, assembly constraints, and model automation | C/C++ API | Proprietary PTC SDK | 2026-08-11 |
 | J-Link / OTK Java | Java automation for Creo components, constraints, parameters, drawings, and BOMs | Java API | Proprietary PTC SDK | 2026-08-11 |
 | PTC Pro/BATCH (`ptcdbatch`) | Headless Creo batch conversion, regeneration, and export scripts | CLI / `.dxc` | Proprietary PTC utility | 2026-08-11 |
