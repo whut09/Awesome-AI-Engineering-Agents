@@ -277,6 +277,7 @@ open-source recommendations. Vendor claims should be validated independently.
 
 | Product | Engineering workflow | Status | Added |
 |:---|:---|:---:| :---: |
+| [Knit](https://knitpcb.com/en/) | Engineer-guided PCB component placement and trace routing in Altium Designer and Cadence Allegro | Free Trial on request | 2026-12-17 |
 | [Cadence AuraStack AI Super Agent](https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis/aurastack-ai-super-agent.html) | PCB and advanced-package planning, constraints, implementation, DFM, and multiphysics orchestration | Announced | 2026-08-12 |
 | [Siemens Fuse EDA AI Agent](https://news.siemens.com/en-us/siemens-fuse-eda-ai-agent/) | Semiconductor, 3D-IC, and PCB design, verification, and sign-off workflows | Production | 2026-08-12 |
 | [Synopsys AgentEngineer](https://www.synopsys.com/ai/agentic-ai.html) | RTL, lint, testbench, and verification workflows | Production | 2026-08-12 |

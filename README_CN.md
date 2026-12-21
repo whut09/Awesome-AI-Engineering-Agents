@@ -260,6 +260,7 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 产品 | 工程流程 | 状态 | 收录日期 |
 |:---|:---|:---:| :---: |
+| [Knit](https://knitpcb.com/) | 在 Altium Designer 与 Cadence Allegro 中由工程师主导的 PCB 元器件布局与布线 | 可申请免费试用 | 2026-12-17 |
 | [Cadence AuraStack AI Super Agent](https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis/aurastack-ai-super-agent.html) | PCB 与先进封装的规划、约束、实现、DFM 及多物理场编排 | 已发布预告 | 2026-08-12 |
 | [Siemens Fuse EDA AI Agent](https://news.siemens.com/en-us/siemens-fuse-eda-ai-agent/) | 半导体、3D-IC 和 PCB 的设计、验证与签核流程 | 生产可用 | 2026-08-12 |
 | [Synopsys AgentEngineer](https://www.synopsys.com/ai/agentic-ai.html) | RTL、lint、测试平台与验证流程 | 生产可用 | 2026-08-12 |
