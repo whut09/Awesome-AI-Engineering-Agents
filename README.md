@@ -570,6 +570,7 @@ geometry, meshing, and post-processing backends for engineering agents.
 
 | Project | Engineering use | Interface | License | Added |
 |:---|:---|:---:|:---:| :---: |
+| [itwalks](https://github.com/abdumutalipabay0/itwalks) | MuJoCo gait search and a 100-world simulated test for small servo-driven walking robots drawn by the agent, with servo-load checks and Arduino, ESP32, or Pico controller export; simulation only, none built yet | CLI / agent skill | MIT | 2026-12-26 |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | FEniCSx-based finite-element project creation, execution, stress/displacement inspection, and provenance checks for agent workflows | Python / CLI / MCP | Apache-2.0 | 2026-09-20 |
 | [build123d](https://github.com/gumyr/build123d) | Scriptable parametric solid modeling for agent-generated CAD | Python | Apache-2.0 | 2026-08-12 |
 | [CadQuery](https://github.com/CadQuery/cadquery) | Parametric CAD generation and STEP/STL export | Python | Apache-2.0 | 2026-08-12 |

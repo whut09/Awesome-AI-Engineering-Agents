@@ -547,6 +547,7 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 项目 | 工程用途 | 接口 | 许可证 | 收录日期 |
 |:---|:---|:---:|:---:| :---: |
+| [itwalks](https://github.com/abdumutalipabay0/itwalks) | 面向智能体绘制的小型舵机步行机器人：在 MuJoCo 中搜索步态，在 100 个条件各异的仿真环境中测试并检查舵机负载，导出 Arduino、ESP32 或 Pico 控制程序；仅限仿真，尚无实物 | CLI / 智能体技能 | MIT | 2026-12-26 |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | 基于 FEniCSx 的有限元项目创建、执行、应力/位移结果检查与来源核验，支持智能体工作流 | Python / CLI / MCP | Apache-2.0 | 2026-09-20 |
 | [build123d](https://github.com/gumyr/build123d) | 面向智能体生成 CAD 的脚本化参数实体建模 | Python | Apache-2.0 | 2026-08-12 |
 | [CadQuery](https://github.com/CadQuery/cadquery) | 参数化 CAD 生成及 STEP/STL 导出 | Python | Apache-2.0 | 2026-08-12 |
