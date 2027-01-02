@@ -597,6 +597,7 @@ geometry, meshing, and post-processing backends for engineering agents.
 
 | Project | Engineering use | Interface | License | Added |
 |:---|:---|:---:|:---:| :---: |
+| [Arc](https://github.com/Archee-Studio/arc) | Text language for mechanical parts that an agent can write, check against units, fits and stated rules, and build into drawings, STEP, and a parts list | CLI / MCP | Apache-2.0 | 2027-01-02 |
 | [itwalks](https://github.com/abdumutalipabay0/itwalks) | MuJoCo gait search and a 100-world simulated test for small servo-driven walking robots drawn by the agent, with servo-load checks and Arduino, ESP32, or Pico controller export; simulation only, none built yet | CLI / agent skill | MIT | 2026-12-26 |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | FEniCSx-based finite-element project creation, execution, stress/displacement inspection, and provenance checks for agent workflows | Python / CLI / MCP | Apache-2.0 | 2026-09-20 |
 | [build123d](https://github.com/gumyr/build123d) | Scriptable parametric solid modeling for agent-generated CAD | Python | Apache-2.0 | 2026-08-12 |
