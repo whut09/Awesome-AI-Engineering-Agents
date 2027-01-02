@@ -524,7 +524,6 @@ manufacturability, and behavior under downstream analysis.
 | [pythonocc-core](https://github.com/tpaviot/pythonocc-core) | Python bindings for headless Open CASCADE geometry validation and measurement services | Python | LGPL-3.0 | 2026-09-02 |
 | [OndselSolver](https://github.com/FreeCAD/OndselSolver) | Constraint-based assembly and multibody solver for mates, joints, and final pose solving | C++ / Python | LGPL-2.1 | 2026-09-02 |
 | [assimp](https://github.com/assimp/assimp) | Multi-format geometry import and conversion for STEP, STL, OBJ, and related assets | C++ | BSD-3-Clause | 2026-09-02 |
-| [blender-mcp](https://github.com/ahujasid/blender-mcp) | MCP control of Blender scenes and Python for visual inspection and VLM feedback | MCP / Python | MIT | 2026-09-02 |
 
 ### Commercial API-Driven CAD Alternatives
 
@@ -596,8 +595,8 @@ geometry, meshing, and post-processing backends for engineering agents.
 
 | Project | Engineering use | Interface | License | Added |
 |:---|:---|:---:|:---:| :---: |
-| [itwalks](https://github.com/abdumutalipabay0/itwalks) | MuJoCo gait search and a 100-world simulated test for small servo-driven walking robots drawn by the agent, with servo-load checks and Arduino, ESP32, or Pico controller export; simulation only, none built yet | CLI / agent skill | MIT | 2026-12-26 |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | FEniCSx-based finite-element project creation, execution, stress/displacement inspection, and provenance checks for agent workflows | Python / CLI / MCP | Apache-2.0 | 2026-09-20 |
+| [blender-mcp](https://github.com/ahujasid/blender-mcp) | MCP control of Blender scenes and Python for visual inspection and VLM feedback | MCP / Python | MIT | 2026-09-02 |
 | [build123d](https://github.com/gumyr/build123d) | Scriptable parametric solid modeling for agent-generated CAD | Python | Apache-2.0 | 2026-08-12 |
 | [CadQuery](https://github.com/CadQuery/cadquery) | Parametric CAD generation and STEP/STL export | Python | Apache-2.0 | 2026-08-12 |
 | [DOLFINx](https://github.com/FEniCS/dolfinx) | Parallel finite-element analysis and PDE solving | Python / C++ | LGPL-3.0 | 2026-08-12 |

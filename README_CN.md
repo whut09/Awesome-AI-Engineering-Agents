@@ -504,7 +504,6 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 | [pythonocc-core](https://github.com/tpaviot/pythonocc-core) | Open CASCADE 的 Python 封装，可构建无头几何校验和测量服务 | Python | LGPL-3.0 | 2026-09-02 |
 | [OndselSolver](https://github.com/FreeCAD/OndselSolver) | 支持配合、关节和最终位姿求解的约束装配与多体动力学求解器 | C++ / Python | LGPL-2.1 | 2026-09-02 |
 | [assimp](https://github.com/assimp/assimp) | STEP、STL、OBJ 等多格式几何导入与转换 | C++ | BSD-3-Clause | 2026-09-02 |
-| [blender-mcp](https://github.com/ahujasid/blender-mcp) | 通过 MCP 和 Python 控制 Blender，用于可视检查和 VLM 反馈 | MCP / Python | MIT | 2026-09-02 |
 
 ### 商业 API 驱动 CAD 替代方案
 
@@ -573,8 +572,8 @@ RTL 生成、功能验证、HLS、综合、时序收敛以及 FPGA 布局布线�
 
 | 项目 | 工程用途 | 接口 | 许可证 | 收录日期 |
 |:---|:---|:---:|:---:| :---: |
-| [itwalks](https://github.com/abdumutalipabay0/itwalks) | 面向智能体绘制的小型舵机步行机器人：在 MuJoCo 中搜索步态，在 100 个条件各异的仿真环境中测试并检查舵机负载，导出 Arduino、ESP32 或 Pico 控制程序；仅限仿真，尚无实物 | CLI / 智能体技能 | MIT | 2026-12-26 |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | 基于 FEniCSx 的有限元项目创建、执行、应力/位移结果检查与来源核验，支持智能体工作流 | Python / CLI / MCP | Apache-2.0 | 2026-09-20 |
+| [blender-mcp](https://github.com/ahujasid/blender-mcp) | 通过 MCP 和 Python 控制 Blender，用于可视检查和 VLM 反馈 | MCP / Python | MIT | 2026-09-02 |
 | [build123d](https://github.com/gumyr/build123d) | 面向智能体生成 CAD 的脚本化参数实体建模 | Python | Apache-2.0 | 2026-08-12 |
 | [CadQuery](https://github.com/CadQuery/cadquery) | 参数化 CAD 生成及 STEP/STL 导出 | Python | Apache-2.0 | 2026-08-12 |
 | [DOLFINx](https://github.com/FEniCS/dolfinx) | 并行有限元分析与 PDE 求解 | Python / C++ | LGPL-3.0 | 2026-08-12 |
